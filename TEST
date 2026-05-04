@@ -1,0 +1,15 @@
+# Clone the test repo
+git clone https://github.com/yourusername/qeist-test
+cd qeist-test
+
+# Create a new branch
+git checkout -b test/qeist-integration
+
+# Make a small change
+echo "# Test file for Qeist PR analysis" > TEST.md
+echo "This PR tests the end-to-end webhook and AI checklist generation." >> TEST.md
+
+# Commit and push
+git add .
+git commit -m "test: add test file to trigger Qeist analysis"
+git push origin test/qeist-integration
